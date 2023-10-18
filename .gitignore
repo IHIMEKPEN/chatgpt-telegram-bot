@@ -12,7 +12,6 @@ coverage
 .next/
 out/
 .idea
-.vscode
 
 # production
 build
@@ -25,7 +24,6 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-.env.local
 .env.prod
 
 .turbo
@@ -36,3 +34,4 @@ dist
 .parcel-cache
 
 *.tsbuildinfo
+config.bat

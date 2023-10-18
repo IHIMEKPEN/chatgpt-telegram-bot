@@ -5,12 +5,12 @@
   "author": "Andrew Ihimekpen<oihimekpen@gmail.com>",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/main.ts",
-    "build": "tsc",
-    "start": "node --experimental-specifier-resolution=node --loader ts-node/esm dist/main.js",
-    "start:pm2": "pm2 start npm --name chatgpt-telegram-bot -- start",
-    "run": "npm run build && npm run start",
-    "run:pm2": "npm run build && npm run start:pm2"
+    "dev": "node init && nodemon src/main.ts",
+    "build": "node init && tsc",
+    "start": "node init && node --experimental-specifier-resolution=node --loader ts-node/esm dist/main.js",
+    "start:pm2": "node init && pm2 start npm --name chatgpt-telegram-bot -- start",
+    "run": "node init && npm run build && npm run start",
+    "run:pm2": "node init && npm run build && npm run start:pm2"
   },
   "license": "MIT",
   "devDependencies": {
@@ -22,6 +22,7 @@
   "dependencies": {
     "chatgpt": "^2.0.5",
     "dotenv": "^16.0.3",
+    "node-fetch": "^3.3.2",
     "nodemon": "^3.0.1",
     "openai": "^4.11.1",
     "telegraf": "^4.11.2",
